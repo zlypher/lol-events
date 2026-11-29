@@ -4,13 +4,5 @@ PRODID:-//Zlypher//LOL Events//EN
 URL:https://zlypher.github.io/lol-events/
 NAME:CTBC Flying Oyster
 X-WR-CALNAME:CTBC Flying Oyster
-BEGIN:VEVENT
-UID:1711004@zlypher.github.io
-SEQUENCE:2
-DTSTAMP:20261029T200500Z
-DTSTART:20261029T200500Z
-DTEND:20261029T230500Z
-SUMMARY:[Worlds] (Group Stage) Round 4: KC vs CFO
-END:VEVENT
 X-WR-CALDESC:CTBC Flying Oyster
 END:VCALENDAR

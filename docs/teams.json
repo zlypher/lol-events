@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:31:37.847Z",
+  "generatedAt": "2026-11-29T07:05:28.835Z",
   "teams": [
     {
       "id": 1566,
@@ -9,15 +9,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/1566/qw_yi_qu_j.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/1566.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/1566.json"
-    },
-    {
-      "id": 130355,
-      "name": "CTBC Flying Oyster",
-      "slug": "ctbc-flying-oyster",
-      "acronym": "CFO",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/130355/ctbc_flying_oysterlogo_square.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/130355.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/130355.json"
     },
     {
       "id": 89,
