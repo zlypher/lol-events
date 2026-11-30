@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:05:28.835Z",
+  "generatedAt": "2026-11-30T07:54:31.197Z",
   "teams": [
     {
       "id": 1566,
@@ -189,15 +189,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/139117/team_gromp_fls_2026_allmode.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139117.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139117.json"
-    },
-    {
-      "id": 390,
-      "name": "Team Liquid",
-      "slug": "liquid",
-      "acronym": "TL",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/390/ezgif_1497965c786bdb14.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/390.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/390.json"
     },
     {
       "id": 126059,

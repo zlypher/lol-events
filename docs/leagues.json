@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:05:28.835Z",
+  "generatedAt": "2026-11-30T07:54:31.197Z",
   "leagues": [
     {
       "id": 296,
@@ -329,7 +329,7 @@
       "url": "https://liquipedia.net/commons/images/thumb/3/33/Equal_Esports_Cup_allmode.png/799px-Equal_Esports_Cup_allmode.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-equal-esports-cup.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-equal-esports-cup.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4264,
