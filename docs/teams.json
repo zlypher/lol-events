@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:54:31.197Z",
+  "generatedAt": "2026-12-01T15:49:34.924Z",
   "teams": [
     {
       "id": 1566,
@@ -74,15 +74,6 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/132568.json"
     },
     {
-      "id": 2883,
-      "name": "Hanwha Life Esports",
-      "slug": "hanwha-life-esports",
-      "acronym": "HLE",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/2883/hanwha-life-esports-1s04vbu0.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/2883.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/2883.json"
-    },
-    {
       "id": 411,
       "name": "Invictus Gaming",
       "slug": "invictus-gaming",
@@ -99,15 +90,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/134078.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/134078.json"
-    },
-    {
-      "id": 133796,
-      "name": "LOS",
-      "slug": "los",
-      "acronym": "LOS",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/133796.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/133796.json"
     },
     {
       "id": 136066,
