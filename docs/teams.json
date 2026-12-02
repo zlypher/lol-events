@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:49:34.924Z",
+  "generatedAt": "2026-12-02T21:20:51.632Z",
   "teams": [
     {
       "id": 1566,
@@ -36,6 +36,15 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/132655/424px_fennel_2021_may_lightmode.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/132655.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/132655.json"
+    },
+    {
+      "id": 139705,
+      "name": "France",
+      "slug": "france-league-of-legends",
+      "acronym": "FRA",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/139705/330px_flag_of_france.svg.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139705.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139705.json"
     },
     {
       "id": 130352,
@@ -153,6 +162,15 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/137170/175px_sk_gaming_2003_lightmode.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/137170.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/137170.json"
+    },
+    {
+      "id": 139706,
+      "name": "Spain",
+      "slug": "spain-league-of-legends",
+      "acronym": "ESP",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/139706/3840px_flag_of_spain__civil_.svg.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139706.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139706.json"
     },
     {
       "id": 126061,
