@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-02T21:20:56.723Z",
+    "generatedAt": "2026-12-04T00:54:17.261Z",
     "matches": {
         "3175": {
             "id": 3175,
@@ -26580,9 +26580,9 @@
         "1808144": {
             "id": 1808144,
             "uid": "1808144@zlypher.github.io",
-            "sequence": 2,
-            "start": "2026-12-05T14:00:00.000Z",
-            "end": "2026-12-05T15:00:00.000Z",
+            "sequence": 3,
+            "start": "2026-12-05T13:30:00.000Z",
+            "end": "2026-12-05T14:30:00.000Z",
             "summary": "(Group Stage) MKOI vs KC",
             "status": null,
             "opponents": [
@@ -26607,9 +26607,9 @@
         "1808145": {
             "id": 1808145,
             "uid": "1808145@zlypher.github.io",
-            "sequence": 2,
-            "start": "2026-12-05T15:00:00.000Z",
-            "end": "2026-12-05T16:00:00.000Z",
+            "sequence": 3,
+            "start": "2026-12-05T14:30:00.000Z",
+            "end": "2026-12-05T15:30:00.000Z",
             "summary": "(Group Stage) G2 vs MKOI",
             "status": null,
             "opponents": [
@@ -26634,9 +26634,9 @@
         "1808146": {
             "id": 1808146,
             "uid": "1808146@zlypher.github.io",
-            "sequence": 2,
-            "start": "2026-12-05T16:00:00.000Z",
-            "end": "2026-12-05T17:00:00.000Z",
+            "sequence": 3,
+            "start": "2026-12-05T15:30:00.000Z",
+            "end": "2026-12-05T16:30:00.000Z",
             "summary": "(Group Stage) FRA vs ESP",
             "status": null,
             "opponents": [
@@ -26661,9 +26661,9 @@
         "1808147": {
             "id": 1808147,
             "uid": "1808147@zlypher.github.io",
-            "sequence": 2,
-            "start": "2026-12-05T17:00:00.000Z",
-            "end": "2026-12-05T18:00:00.000Z",
+            "sequence": 3,
+            "start": "2026-12-05T16:30:00.000Z",
+            "end": "2026-12-05T17:30:00.000Z",
             "summary": "(Group Stage) T1 vs KC",
             "status": null,
             "opponents": [
@@ -26688,9 +26688,9 @@
         "1808148": {
             "id": 1808148,
             "uid": "1808148@zlypher.github.io",
-            "sequence": 2,
-            "start": "2026-12-05T18:00:00.000Z",
-            "end": "2026-12-05T19:00:00.000Z",
+            "sequence": 3,
+            "start": "2026-12-05T17:30:00.000Z",
+            "end": "2026-12-05T18:30:00.000Z",
             "summary": "(Group Stage) T1 vs G2",
             "status": null,
             "opponents": [
@@ -26715,9 +26715,9 @@
         "1808149": {
             "id": 1808149,
             "uid": "1808149@zlypher.github.io",
-            "sequence": 2,
-            "start": "2026-12-05T19:00:00.000Z",
-            "end": "2026-12-05T20:00:00.000Z",
+            "sequence": 3,
+            "start": "2026-12-05T18:30:00.000Z",
+            "end": "2026-12-05T19:30:00.000Z",
             "summary": "(Group Stage) T1 vs MKOI",
             "status": null,
             "opponents": [
