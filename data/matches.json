@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-04T00:54:17.261Z",
+    "generatedAt": "2026-12-05T07:26:40.756Z",
     "matches": {
         "3175": {
             "id": 3175,
@@ -26819,6 +26819,1113 @@
             ],
             "leagueId": 5455,
             "leagueName": "Nova Series"
+        },
+        "1853478": {
+            "id": 1853478,
+            "uid": "1853478@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-15T16:00:00.000Z",
+            "end": "2027-01-15T19:00:00.000Z",
+            "summary": "VIT vs GX",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 115,
+                    "name": "Team Vitality",
+                    "slug": "vitality",
+                    "acronym": "VIT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+                },
+                {
+                    "id": 134068,
+                    "name": "GIANTX",
+                    "slug": "giantx",
+                    "acronym": "GX",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853479": {
+            "id": 1853479,
+            "uid": "1853479@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-15T18:15:00.000Z",
+            "end": "2027-01-15T21:15:00.000Z",
+            "summary": "MKOI vs KC",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 126536,
+                    "name": "Movistar KOI",
+                    "slug": "mad-lions-league-of-legends",
+                    "acronym": "MKOI",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+                },
+                {
+                    "id": 134078,
+                    "name": "Karmine Corp",
+                    "slug": "karmine-corp-academy",
+                    "acronym": "KC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853480": {
+            "id": 1853480,
+            "uid": "1853480@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-16T16:00:00.000Z",
+            "end": "2027-01-16T19:00:00.000Z",
+            "summary": "SHFT vs Navi",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 137726,
+                    "name": "Shifters",
+                    "slug": "shifters",
+                    "acronym": "SHFT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+                },
+                {
+                    "id": 137057,
+                    "name": "Natus Vincere",
+                    "slug": "natus-vincere-league-of-legends",
+                    "acronym": "Navi",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853481": {
+            "id": 1853481,
+            "uid": "1853481@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-16T18:15:00.000Z",
+            "end": "2027-01-16T21:15:00.000Z",
+            "summary": "G2 vs TH",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 88,
+                    "name": "G2 Esports",
+                    "slug": "g2-esports",
+                    "acronym": "G2",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+                },
+                {
+                    "id": 130105,
+                    "name": "Team Heretics",
+                    "slug": "team-heretics",
+                    "acronym": "TH",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853482": {
+            "id": 1853482,
+            "uid": "1853482@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-17T16:00:00.000Z",
+            "end": "2027-01-17T19:00:00.000Z",
+            "summary": "GX vs SK",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134068,
+                    "name": "GIANTX",
+                    "slug": "giantx",
+                    "acronym": "GX",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+                },
+                {
+                    "id": 395,
+                    "name": "SK Gaming",
+                    "slug": "sk-gaming",
+                    "acronym": "SK",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853483": {
+            "id": 1853483,
+            "uid": "1853483@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-17T18:15:00.000Z",
+            "end": "2027-01-17T21:15:00.000Z",
+            "summary": "KC vs FNC",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134078,
+                    "name": "Karmine Corp",
+                    "slug": "karmine-corp-academy",
+                    "acronym": "KC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+                },
+                {
+                    "id": 394,
+                    "name": "Fnatic",
+                    "slug": "fnatic",
+                    "acronym": "FNC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853484": {
+            "id": 1853484,
+            "uid": "1853484@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-18T16:00:00.000Z",
+            "end": "2027-01-18T19:00:00.000Z",
+            "summary": "TH vs SHFT",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 130105,
+                    "name": "Team Heretics",
+                    "slug": "team-heretics",
+                    "acronym": "TH",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+                },
+                {
+                    "id": 137726,
+                    "name": "Shifters",
+                    "slug": "shifters",
+                    "acronym": "SHFT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853485": {
+            "id": 1853485,
+            "uid": "1853485@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-18T18:15:00.000Z",
+            "end": "2027-01-18T21:15:00.000Z",
+            "summary": "FNC vs MKOI",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 394,
+                    "name": "Fnatic",
+                    "slug": "fnatic",
+                    "acronym": "FNC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+                },
+                {
+                    "id": 126536,
+                    "name": "Movistar KOI",
+                    "slug": "mad-lions-league-of-legends",
+                    "acronym": "MKOI",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853486": {
+            "id": 1853486,
+            "uid": "1853486@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-21T16:00:00.000Z",
+            "end": "2027-01-21T19:00:00.000Z",
+            "summary": "SHFT vs SK",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 137726,
+                    "name": "Shifters",
+                    "slug": "shifters",
+                    "acronym": "SHFT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+                },
+                {
+                    "id": 395,
+                    "name": "SK Gaming",
+                    "slug": "sk-gaming",
+                    "acronym": "SK",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853487": {
+            "id": 1853487,
+            "uid": "1853487@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-21T18:15:00.000Z",
+            "end": "2027-01-21T21:15:00.000Z",
+            "summary": "Navi vs GX",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 137057,
+                    "name": "Natus Vincere",
+                    "slug": "natus-vincere-league-of-legends",
+                    "acronym": "Navi",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+                },
+                {
+                    "id": 134068,
+                    "name": "GIANTX",
+                    "slug": "giantx",
+                    "acronym": "GX",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853488": {
+            "id": 1853488,
+            "uid": "1853488@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-22T16:00:00.000Z",
+            "end": "2027-01-22T19:00:00.000Z",
+            "summary": "VIT vs FNC",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 115,
+                    "name": "Team Vitality",
+                    "slug": "vitality",
+                    "acronym": "VIT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+                },
+                {
+                    "id": 394,
+                    "name": "Fnatic",
+                    "slug": "fnatic",
+                    "acronym": "FNC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853489": {
+            "id": 1853489,
+            "uid": "1853489@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-22T18:15:00.000Z",
+            "end": "2027-01-22T21:15:00.000Z",
+            "summary": "SK vs KC",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 395,
+                    "name": "SK Gaming",
+                    "slug": "sk-gaming",
+                    "acronym": "SK",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+                },
+                {
+                    "id": 134078,
+                    "name": "Karmine Corp",
+                    "slug": "karmine-corp-academy",
+                    "acronym": "KC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853490": {
+            "id": 1853490,
+            "uid": "1853490@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-23T16:00:00.000Z",
+            "end": "2027-01-23T19:00:00.000Z",
+            "summary": "GX vs G2",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134068,
+                    "name": "GIANTX",
+                    "slug": "giantx",
+                    "acronym": "GX",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+                },
+                {
+                    "id": 88,
+                    "name": "G2 Esports",
+                    "slug": "g2-esports",
+                    "acronym": "G2",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853491": {
+            "id": 1853491,
+            "uid": "1853491@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-23T18:15:00.000Z",
+            "end": "2027-01-23T21:15:00.000Z",
+            "summary": "TH vs MKOI",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 130105,
+                    "name": "Team Heretics",
+                    "slug": "team-heretics",
+                    "acronym": "TH",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+                },
+                {
+                    "id": 126536,
+                    "name": "Movistar KOI",
+                    "slug": "mad-lions-league-of-legends",
+                    "acronym": "MKOI",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853492": {
+            "id": 1853492,
+            "uid": "1853492@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-24T13:00:00.000Z",
+            "end": "2027-01-24T16:00:00.000Z",
+            "summary": "SK vs Navi",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 395,
+                    "name": "SK Gaming",
+                    "slug": "sk-gaming",
+                    "acronym": "SK",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+                },
+                {
+                    "id": 137057,
+                    "name": "Natus Vincere",
+                    "slug": "natus-vincere-league-of-legends",
+                    "acronym": "Navi",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853493": {
+            "id": 1853493,
+            "uid": "1853493@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-24T15:15:00.000Z",
+            "end": "2027-01-24T18:15:00.000Z",
+            "summary": "FNC vs SHFT",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 394,
+                    "name": "Fnatic",
+                    "slug": "fnatic",
+                    "acronym": "FNC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+                },
+                {
+                    "id": 137726,
+                    "name": "Shifters",
+                    "slug": "shifters",
+                    "acronym": "SHFT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853494": {
+            "id": 1853494,
+            "uid": "1853494@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-24T17:30:00.000Z",
+            "end": "2027-01-24T20:30:00.000Z",
+            "summary": "MKOI vs VIT",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 126536,
+                    "name": "Movistar KOI",
+                    "slug": "mad-lions-league-of-legends",
+                    "acronym": "MKOI",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+                },
+                {
+                    "id": 115,
+                    "name": "Team Vitality",
+                    "slug": "vitality",
+                    "acronym": "VIT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853495": {
+            "id": 1853495,
+            "uid": "1853495@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-25T16:00:00.000Z",
+            "end": "2027-01-25T19:00:00.000Z",
+            "summary": "G2 vs SHFT",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 88,
+                    "name": "G2 Esports",
+                    "slug": "g2-esports",
+                    "acronym": "G2",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+                },
+                {
+                    "id": 137726,
+                    "name": "Shifters",
+                    "slug": "shifters",
+                    "acronym": "SHFT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853496": {
+            "id": 1853496,
+            "uid": "1853496@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-25T18:15:00.000Z",
+            "end": "2027-01-25T21:15:00.000Z",
+            "summary": "KC vs TH",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134078,
+                    "name": "Karmine Corp",
+                    "slug": "karmine-corp-academy",
+                    "acronym": "KC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+                },
+                {
+                    "id": 130105,
+                    "name": "Team Heretics",
+                    "slug": "team-heretics",
+                    "acronym": "TH",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853497": {
+            "id": 1853497,
+            "uid": "1853497@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-28T16:00:00.000Z",
+            "end": "2027-01-28T19:00:00.000Z",
+            "summary": "VIT vs G2",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 115,
+                    "name": "Team Vitality",
+                    "slug": "vitality",
+                    "acronym": "VIT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+                },
+                {
+                    "id": 88,
+                    "name": "G2 Esports",
+                    "slug": "g2-esports",
+                    "acronym": "G2",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853498": {
+            "id": 1853498,
+            "uid": "1853498@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-28T18:15:00.000Z",
+            "end": "2027-01-28T21:15:00.000Z",
+            "summary": "FNC vs TH",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 394,
+                    "name": "Fnatic",
+                    "slug": "fnatic",
+                    "acronym": "FNC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+                },
+                {
+                    "id": 130105,
+                    "name": "Team Heretics",
+                    "slug": "team-heretics",
+                    "acronym": "TH",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853499": {
+            "id": 1853499,
+            "uid": "1853499@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-29T16:00:00.000Z",
+            "end": "2027-01-29T19:00:00.000Z",
+            "summary": "SHFT vs VIT",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 137726,
+                    "name": "Shifters",
+                    "slug": "shifters",
+                    "acronym": "SHFT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+                },
+                {
+                    "id": 115,
+                    "name": "Team Vitality",
+                    "slug": "vitality",
+                    "acronym": "VIT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853500": {
+            "id": 1853500,
+            "uid": "1853500@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-29T18:15:00.000Z",
+            "end": "2027-01-29T21:15:00.000Z",
+            "summary": "GX vs MKOI",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134068,
+                    "name": "GIANTX",
+                    "slug": "giantx",
+                    "acronym": "GX",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+                },
+                {
+                    "id": 126536,
+                    "name": "Movistar KOI",
+                    "slug": "mad-lions-league-of-legends",
+                    "acronym": "MKOI",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853501": {
+            "id": 1853501,
+            "uid": "1853501@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-30T16:00:00.000Z",
+            "end": "2027-01-30T19:00:00.000Z",
+            "summary": "SK vs FNC",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 395,
+                    "name": "SK Gaming",
+                    "slug": "sk-gaming",
+                    "acronym": "SK",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+                },
+                {
+                    "id": 394,
+                    "name": "Fnatic",
+                    "slug": "fnatic",
+                    "acronym": "FNC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853502": {
+            "id": 1853502,
+            "uid": "1853502@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-30T18:15:00.000Z",
+            "end": "2027-01-30T21:15:00.000Z",
+            "summary": "Navi vs KC",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 137057,
+                    "name": "Natus Vincere",
+                    "slug": "natus-vincere-league-of-legends",
+                    "acronym": "Navi",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+                },
+                {
+                    "id": 134078,
+                    "name": "Karmine Corp",
+                    "slug": "karmine-corp-academy",
+                    "acronym": "KC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853503": {
+            "id": 1853503,
+            "uid": "1853503@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-31T13:00:00.000Z",
+            "end": "2027-01-31T16:00:00.000Z",
+            "summary": "GX vs SHFT",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134068,
+                    "name": "GIANTX",
+                    "slug": "giantx",
+                    "acronym": "GX",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+                },
+                {
+                    "id": 137726,
+                    "name": "Shifters",
+                    "slug": "shifters",
+                    "acronym": "SHFT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853504": {
+            "id": 1853504,
+            "uid": "1853504@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-31T15:15:00.000Z",
+            "end": "2027-01-31T18:15:00.000Z",
+            "summary": "MKOI vs Navi",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 126536,
+                    "name": "Movistar KOI",
+                    "slug": "mad-lions-league-of-legends",
+                    "acronym": "MKOI",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+                },
+                {
+                    "id": 137057,
+                    "name": "Natus Vincere",
+                    "slug": "natus-vincere-league-of-legends",
+                    "acronym": "Navi",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853505": {
+            "id": 1853505,
+            "uid": "1853505@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-31T17:30:00.000Z",
+            "end": "2027-01-31T20:30:00.000Z",
+            "summary": "G2 vs FNC",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 88,
+                    "name": "G2 Esports",
+                    "slug": "g2-esports",
+                    "acronym": "G2",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+                },
+                {
+                    "id": 394,
+                    "name": "Fnatic",
+                    "slug": "fnatic",
+                    "acronym": "FNC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853506": {
+            "id": 1853506,
+            "uid": "1853506@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-01T16:00:00.000Z",
+            "end": "2027-02-01T19:00:00.000Z",
+            "summary": "TH vs SK",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 130105,
+                    "name": "Team Heretics",
+                    "slug": "team-heretics",
+                    "acronym": "TH",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+                },
+                {
+                    "id": 395,
+                    "name": "SK Gaming",
+                    "slug": "sk-gaming",
+                    "acronym": "SK",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853507": {
+            "id": 1853507,
+            "uid": "1853507@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-01T18:15:00.000Z",
+            "end": "2027-02-01T21:15:00.000Z",
+            "summary": "KC vs GX",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134078,
+                    "name": "Karmine Corp",
+                    "slug": "karmine-corp-academy",
+                    "acronym": "KC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+                },
+                {
+                    "id": 134068,
+                    "name": "GIANTX",
+                    "slug": "giantx",
+                    "acronym": "GX",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853508": {
+            "id": 1853508,
+            "uid": "1853508@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-04T16:00:00.000Z",
+            "end": "2027-02-04T19:00:00.000Z",
+            "summary": "SK vs MKOI",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 395,
+                    "name": "SK Gaming",
+                    "slug": "sk-gaming",
+                    "acronym": "SK",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+                },
+                {
+                    "id": 126536,
+                    "name": "Movistar KOI",
+                    "slug": "mad-lions-league-of-legends",
+                    "acronym": "MKOI",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853509": {
+            "id": 1853509,
+            "uid": "1853509@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-04T18:15:00.000Z",
+            "end": "2027-02-04T21:15:00.000Z",
+            "summary": "FNC vs Navi",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 394,
+                    "name": "Fnatic",
+                    "slug": "fnatic",
+                    "acronym": "FNC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+                },
+                {
+                    "id": 137057,
+                    "name": "Natus Vincere",
+                    "slug": "natus-vincere-league-of-legends",
+                    "acronym": "Navi",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853510": {
+            "id": 1853510,
+            "uid": "1853510@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-05T16:00:00.000Z",
+            "end": "2027-02-05T19:00:00.000Z",
+            "summary": "VIT vs TH",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 115,
+                    "name": "Team Vitality",
+                    "slug": "vitality",
+                    "acronym": "VIT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+                },
+                {
+                    "id": 130105,
+                    "name": "Team Heretics",
+                    "slug": "team-heretics",
+                    "acronym": "TH",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853511": {
+            "id": 1853511,
+            "uid": "1853511@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-05T18:15:00.000Z",
+            "end": "2027-02-05T21:15:00.000Z",
+            "summary": "G2 vs SK",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 88,
+                    "name": "G2 Esports",
+                    "slug": "g2-esports",
+                    "acronym": "G2",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+                },
+                {
+                    "id": 395,
+                    "name": "SK Gaming",
+                    "slug": "sk-gaming",
+                    "acronym": "SK",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853512": {
+            "id": 1853512,
+            "uid": "1853512@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-06T16:00:00.000Z",
+            "end": "2027-02-06T19:00:00.000Z",
+            "summary": "SHFT vs MKOI",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 137726,
+                    "name": "Shifters",
+                    "slug": "shifters",
+                    "acronym": "SHFT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+                },
+                {
+                    "id": 126536,
+                    "name": "Movistar KOI",
+                    "slug": "mad-lions-league-of-legends",
+                    "acronym": "MKOI",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853513": {
+            "id": 1853513,
+            "uid": "1853513@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-06T18:15:00.000Z",
+            "end": "2027-02-06T21:15:00.000Z",
+            "summary": "TH vs GX",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 130105,
+                    "name": "Team Heretics",
+                    "slug": "team-heretics",
+                    "acronym": "TH",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+                },
+                {
+                    "id": 134068,
+                    "name": "GIANTX",
+                    "slug": "giantx",
+                    "acronym": "GX",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853514": {
+            "id": 1853514,
+            "uid": "1853514@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-07T13:00:00.000Z",
+            "end": "2027-02-07T16:00:00.000Z",
+            "summary": "SK vs VIT",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 395,
+                    "name": "SK Gaming",
+                    "slug": "sk-gaming",
+                    "acronym": "SK",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+                },
+                {
+                    "id": 115,
+                    "name": "Team Vitality",
+                    "slug": "vitality",
+                    "acronym": "VIT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853515": {
+            "id": 1853515,
+            "uid": "1853515@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-07T15:15:00.000Z",
+            "end": "2027-02-07T18:15:00.000Z",
+            "summary": "GX vs FNC",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134068,
+                    "name": "GIANTX",
+                    "slug": "giantx",
+                    "acronym": "GX",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+                },
+                {
+                    "id": 394,
+                    "name": "Fnatic",
+                    "slug": "fnatic",
+                    "acronym": "FNC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853516": {
+            "id": 1853516,
+            "uid": "1853516@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-07T17:30:00.000Z",
+            "end": "2027-02-07T20:30:00.000Z",
+            "summary": "MKOI vs G2",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 126536,
+                    "name": "Movistar KOI",
+                    "slug": "mad-lions-league-of-legends",
+                    "acronym": "MKOI",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+                },
+                {
+                    "id": 88,
+                    "name": "G2 Esports",
+                    "slug": "g2-esports",
+                    "acronym": "G2",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853517": {
+            "id": 1853517,
+            "uid": "1853517@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-08T16:00:00.000Z",
+            "end": "2027-02-08T19:00:00.000Z",
+            "summary": "KC vs SHFT",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134078,
+                    "name": "Karmine Corp",
+                    "slug": "karmine-corp-academy",
+                    "acronym": "KC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+                },
+                {
+                    "id": 137726,
+                    "name": "Shifters",
+                    "slug": "shifters",
+                    "acronym": "SHFT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1853518": {
+            "id": 1853518,
+            "uid": "1853518@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-08T18:15:00.000Z",
+            "end": "2027-02-08T21:15:00.000Z",
+            "summary": "Navi vs TH",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 137057,
+                    "name": "Natus Vincere",
+                    "slug": "natus-vincere-league-of-legends",
+                    "acronym": "Navi",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+                },
+                {
+                    "id": 130105,
+                    "name": "Team Heretics",
+                    "slug": "team-heretics",
+                    "acronym": "TH",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
         }
     }
 }

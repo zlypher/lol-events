@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:54:12.267Z",
+  "generatedAt": "2026-12-05T07:26:35.555Z",
   "teams": [
     {
       "id": 1566,
@@ -38,6 +38,15 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/132655.json"
     },
     {
+      "id": 394,
+      "name": "Fnatic",
+      "slug": "fnatic",
+      "acronym": "FNC",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/394.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/394.json"
+    },
+    {
       "id": 139705,
       "name": "France",
       "slug": "france-league-of-legends",
@@ -74,6 +83,15 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/2882.json"
     },
     {
+      "id": 134068,
+      "name": "GIANTX",
+      "slug": "giantx",
+      "acronym": "GX",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/134068.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/134068.json"
+    },
+    {
       "id": 132568,
       "name": "Ground Zero Gaming",
       "slug": "ground-zero-gaming-league-of-legends",
@@ -101,15 +119,6 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/134078.json"
     },
     {
-      "id": 136066,
-      "name": "LYON",
-      "slug": "lyon",
-      "acronym": "LY",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/136066/lyon__25282024_american_team_2529logo_square.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/136066.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/136066.json"
-    },
-    {
       "id": 137577,
       "name": "Mental Rush",
       "slug": "mental-rush",
@@ -126,6 +135,15 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/126536.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/126536.json"
+    },
+    {
+      "id": 137057,
+      "name": "Natus Vincere",
+      "slug": "natus-vincere-league-of-legends",
+      "acronym": "Navi",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/137057.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/137057.json"
     },
     {
       "id": 139359,
@@ -146,6 +164,15 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/138127.json"
     },
     {
+      "id": 137726,
+      "name": "Shifters",
+      "slug": "shifters",
+      "acronym": "SHFT",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/137726.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/137726.json"
+    },
+    {
       "id": 139640,
       "name": "Six Tung Tung Tung Sahurs",
       "slug": "six-tung-tung-tung-sahurs",
@@ -153,6 +180,15 @@
       "logoUrl": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139640.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139640.json"
+    },
+    {
+      "id": 395,
+      "name": "SK Gaming",
+      "slug": "sk-gaming",
+      "acronym": "SK",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/395.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/395.json"
     },
     {
       "id": 137170,
@@ -191,13 +227,22 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139117.json"
     },
     {
-      "id": 126059,
-      "name": "Top Esports",
-      "slug": "top-esports",
-      "acronym": "TES",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/126059/top_esportslogo_square.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/126059.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/126059.json"
+      "id": 130105,
+      "name": "Team Heretics",
+      "slug": "team-heretics",
+      "acronym": "TH",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/130105.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/130105.json"
+    },
+    {
+      "id": 115,
+      "name": "Team Vitality",
+      "slug": "vitality",
+      "acronym": "VIT",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/115.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/115.json"
     },
     {
       "id": 137371,
