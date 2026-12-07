@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:12:25.551Z",
+  "generatedAt": "2026-12-07T07:47:49.285Z",
   "leagues": [
     {
       "id": 296,
@@ -789,7 +789,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-ljl-japan.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-ljl-japan.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4199,
@@ -999,7 +999,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-nexus-league.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-nexus-league.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4411,
