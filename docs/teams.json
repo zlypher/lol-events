@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:47:49.285Z",
+  "generatedAt": "2026-12-08T10:46:10.721Z",
   "teams": [
     {
       "id": 1566,
@@ -90,15 +90,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/132568/ground_zero_gaminglogo_square.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/132568.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/132568.json"
-    },
-    {
-      "id": 411,
-      "name": "Invictus Gaming",
-      "slug": "invictus-gaming",
-      "acronym": "IG",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/411/invictus_gaminglogo_square.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/411.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/411.json"
     },
     {
       "id": 134078,
