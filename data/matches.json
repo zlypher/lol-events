@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-08T10:46:16.019Z",
+    "generatedAt": "2026-12-09T11:01:12.230Z",
     "matches": {
         "3175": {
             "id": 3175,
@@ -27926,6 +27926,107 @@
             ],
             "leagueId": 4197,
             "leagueName": "LEC"
+        },
+        "1861419": {
+            "id": 1861419,
+            "uid": "1861419@zlypher.github.io",
+            "sequence": 1,
+            "start": "2026-12-06T16:00:00.000Z",
+            "end": "2026-12-06T21:00:00.000Z",
+            "summary": "(Playoffs) Upper Bracket Final: DKB vs DKB vs VFB",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 135654,
+                    "name": "DKB XPERION NXT",
+                    "slug": "dkb-xperion-nxt",
+                    "acronym": "DKB",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/135654/dkb_xperion_nx_tlogo_square.png"
+                },
+                {
+                    "id": 137064,
+                    "name": "VfB eSports",
+                    "slug": "vfb-esports",
+                    "acronym": "VFB",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137064/ezgif_58f816b45a39a4fc.png"
+                }
+            ],
+            "leagueId": 5033,
+            "leagueName": "Prime League 2nd Division"
+        },
+        "1861420": {
+            "id": 1861420,
+            "uid": "1861420@zlypher.github.io",
+            "sequence": 1,
+            "start": "2026-12-08T17:00:00.000Z",
+            "end": "2026-12-08T22:00:00.000Z",
+            "summary": "(Playoffs) Lower Bracket Semifinals: BAN vs BABO",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 139730,
+                    "name": " The Bandits Prime",
+                    "slug": "the-bandits-prime",
+                    "acronym": "BAN",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/139730/the_banditslogo_square.png"
+                },
+                {
+                    "id": 139729,
+                    "name": "Babos Gaming",
+                    "slug": "babos-gaming-league-of-legends",
+                    "acronym": "BABO",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/139729/babos_gaming_allmode.png"
+                }
+            ],
+            "leagueId": 5033,
+            "leagueName": "Prime League 2nd Division"
+        },
+        "1861421": {
+            "id": 1861421,
+            "uid": "1861421@zlypher.github.io",
+            "sequence": 1,
+            "start": "2026-12-11T17:00:00.000Z",
+            "end": "2026-12-11T22:00:00.000Z",
+            "summary": "(Playoffs) Lower Bracket Final: DKB vs BAN",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 135654,
+                    "name": "DKB XPERION NXT",
+                    "slug": "dkb-xperion-nxt",
+                    "acronym": "DKB",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/135654/dkb_xperion_nx_tlogo_square.png"
+                },
+                {
+                    "id": 139730,
+                    "name": " The Bandits Prime",
+                    "slug": "the-bandits-prime",
+                    "acronym": "BAN",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/139730/the_banditslogo_square.png"
+                }
+            ],
+            "leagueId": 5033,
+            "leagueName": "Prime League 2nd Division"
+        },
+        "1861422": {
+            "id": 1861422,
+            "uid": "1861422@zlypher.github.io",
+            "sequence": 1,
+            "start": "2026-12-13T16:00:00.000Z",
+            "end": "2026-12-13T21:00:00.000Z",
+            "summary": "(Playoffs) Grand Final: VFB vs TBD",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 137064,
+                    "name": "VfB eSports",
+                    "slug": "vfb-esports",
+                    "acronym": "VFB",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137064/ezgif_58f816b45a39a4fc.png"
+                }
+            ],
+            "leagueId": 5033,
+            "leagueName": "Prime League 2nd Division"
         }
     }
 }

@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-08T10:46:10.721Z",
+  "generatedAt": "2026-12-09T11:01:06.778Z",
   "teams": [
+    {
+      "id": 139730,
+      "name": " The Bandits Prime",
+      "slug": "the-bandits-prime",
+      "acronym": "BAN",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/139730/the_banditslogo_square.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139730.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139730.json"
+    },
+    {
+      "id": 139729,
+      "name": "Babos Gaming",
+      "slug": "babos-gaming-league-of-legends",
+      "acronym": "BABO",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/139729/babos_gaming_allmode.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139729.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139729.json"
+    },
     {
       "id": 1566,
       "name": "Bilibili Gaming",
@@ -18,6 +36,15 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/89/780px_detonatio_n_focus_me_2022_lightmode.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/89.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/89.json"
+    },
+    {
+      "id": 135654,
+      "name": "DKB XPERION NXT",
+      "slug": "dkb-xperion-nxt",
+      "acronym": "DKB",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/135654/dkb_xperion_nx_tlogo_square.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/135654.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/135654.json"
     },
     {
       "id": 132655,
@@ -225,6 +252,15 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/115.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/115.json"
+    },
+    {
+      "id": 137064,
+      "name": "VfB eSports",
+      "slug": "vfb-esports",
+      "acronym": "VFB",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/137064/ezgif_58f816b45a39a4fc.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/137064.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/137064.json"
     },
     {
       "id": 137371,
