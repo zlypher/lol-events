@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:01:06.778Z",
+  "generatedAt": "2026-12-10T14:14:37.120Z",
   "teams": [
     {
       "id": 139730,
@@ -45,15 +45,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/135654/dkb_xperion_nx_tlogo_square.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/135654.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/135654.json"
-    },
-    {
-      "id": 132655,
-      "name": "FENNEL",
-      "slug": "fennel-league-of-legends",
-      "acronym": "FNL",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/132655/424px_fennel_2021_may_lightmode.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/132655.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/132655.json"
     },
     {
       "id": 394,
@@ -225,15 +216,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/126061/t_oscq04.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/126061.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/126061.json"
-    },
-    {
-      "id": 139117,
-      "name": "Team Gromp",
-      "slug": "gromp-esports",
-      "acronym": null,
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/139117/team_gromp_fls_2026_allmode.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139117.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139117.json"
     },
     {
       "id": 130105,

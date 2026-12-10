@@ -13,7 +13,7 @@ The `.ical` files for all leagues are updated daily. The last update date can be
 
 ## Calendars by League
 
-Last update: 09.12.2026, 11:01
+Last update: 10.12.2026, 14:14
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -165,7 +165,7 @@ Last update: 09.12.2026, 11:01
 
 ## Calendars by Team
 
-Last update: 09.12.2026, 11:01
+Last update: 10.12.2026, 14:14
 
 |                                                                                                                                                                                  | Team                               |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -174,7 +174,6 @@ Last update: 09.12.2026, 11:01
 | <img src="https://cdn-api.pandascore.co/images/team/image/1566/qw_yi_qu_j.png" alt="Bilibili Gaming Logo" width="24" height="24" /> | Bilibili Gaming | https://zlypher.github.io/lol-events/cal/team/1566.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/89/780px_detonatio_n_focus_me_2022_lightmode.png" alt="DetonatioN FocusMe Logo" width="24" height="24" /> | DetonatioN FocusMe | https://zlypher.github.io/lol-events/cal/team/89.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/135654/dkb_xperion_nx_tlogo_square.png" alt="DKB XPERION NXT Logo" width="24" height="24" /> | DKB XPERION NXT | https://zlypher.github.io/lol-events/cal/team/135654.ical
-| <img src="https://cdn-api.pandascore.co/images/team/image/132655/424px_fennel_2021_may_lightmode.png" alt="FENNEL Logo" width="24" height="24" /> | FENNEL | https://zlypher.github.io/lol-events/cal/team/132655.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png" alt="Fnatic Logo" width="24" height="24" /> | Fnatic | https://zlypher.github.io/lol-events/cal/team/394.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/139705/330px_flag_of_france.svg.png" alt="France Logo" width="24" height="24" /> | France | https://zlypher.github.io/lol-events/cal/team/139705.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/130352/600px_frank_esports_2022_lightmode_full.png" alt="Frank Esports Logo" width="24" height="24" /> | Frank Esports | https://zlypher.github.io/lol-events/cal/team/130352.ical
@@ -194,7 +193,6 @@ Last update: 09.12.2026, 11:01
 | <img src="https://cdn-api.pandascore.co/images/team/image/137170/175px_sk_gaming_2003_lightmode.png" alt="SK Gaming Avarosa Logo" width="24" height="24" /> | SK Gaming Avarosa | https://zlypher.github.io/lol-events/cal/team/137170.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/139706/3840px_flag_of_spain__civil_.svg.png" alt="Spain Logo" width="24" height="24" /> | Spain | https://zlypher.github.io/lol-events/cal/team/139706.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/126061/t_oscq04.png" alt="T1 Logo" width="24" height="24" /> | T1 | https://zlypher.github.io/lol-events/cal/team/126061.ical
-| <img src="https://cdn-api.pandascore.co/images/team/image/139117/team_gromp_fls_2026_allmode.png" alt="Team Gromp Logo" width="24" height="24" /> | Team Gromp | https://zlypher.github.io/lol-events/cal/team/139117.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png" alt="Team Heretics Logo" width="24" height="24" /> | Team Heretics | https://zlypher.github.io/lol-events/cal/team/130105.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png" alt="Team Vitality Logo" width="24" height="24" /> | Team Vitality | https://zlypher.github.io/lol-events/cal/team/115.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/137064/ezgif_58f816b45a39a4fc.png" alt="VfB eSports Logo" width="24" height="24" /> | VfB eSports | https://zlypher.github.io/lol-events/cal/team/137064.ical
@@ -214,7 +212,7 @@ See official steps here: [Sync your calendar with computer programs](https://sup
 
 ## Supported Leagues
 
-Last update: 09.12.2026, 11:01
+Last update: 10.12.2026, 14:14
 
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/296/all-star_2020_logo-png" alt="All-Star Logo" width="50" height="50" /></a>
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/5292/americas_challengers-png" alt="Americas Challengers Logo" width="50" height="50" /></a>
