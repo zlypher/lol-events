@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:14:37.120Z",
+  "generatedAt": "2026-12-11T14:51:07.280Z",
   "leagues": [
     {
       "id": 296,
@@ -279,7 +279,7 @@
       "url": "http://lol.balkanesports.com/en",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-ebl.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-ebl.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4795,

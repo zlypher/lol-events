@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:14:37.120Z",
+  "generatedAt": "2026-12-11T14:51:07.280Z",
   "teams": [
     {
       "id": 139730,
@@ -65,15 +65,6 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139705.json"
     },
     {
-      "id": 130352,
-      "name": "Frank Esports",
-      "slug": "frank-esports",
-      "acronym": "FNK",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/130352/600px_frank_esports_2022_lightmode_full.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/130352.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/130352.json"
-    },
-    {
       "id": 88,
       "name": "G2 Esports",
       "slug": "g2-esports",
@@ -99,15 +90,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/134068.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/134068.json"
-    },
-    {
-      "id": 132568,
-      "name": "Ground Zero Gaming",
-      "slug": "ground-zero-gaming-league-of-legends",
-      "acronym": "GZ",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/132568/ground_zero_gaminglogo_square.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/132568.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/132568.json"
     },
     {
       "id": 134078,
