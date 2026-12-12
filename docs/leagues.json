@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:51:07.280Z",
+  "generatedAt": "2026-12-12T14:38:24.025Z",
   "leagues": [
     {
       "id": 296,
@@ -1029,7 +1029,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-north-american-challengers-league.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-north-american-challengers-league.json",
-      "active": true
+      "active": false
     },
     {
       "id": 5455,
@@ -1289,7 +1289,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-turkey-championship-league.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-turkey-championship-league.json",
-      "active": true
+      "active": false
     },
     {
       "id": 5051,

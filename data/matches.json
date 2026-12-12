@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-11T14:51:12.575Z",
+    "generatedAt": "2026-12-12T14:38:29.450Z",
     "matches": {
         "3175": {
             "id": 3175,
@@ -28011,10 +28011,10 @@
         "1861422": {
             "id": 1861422,
             "uid": "1861422@zlypher.github.io",
-            "sequence": 1,
+            "sequence": 2,
             "start": "2026-12-13T16:00:00.000Z",
             "end": "2026-12-13T21:00:00.000Z",
-            "summary": "(Playoffs) Grand Final: VFB vs TBD",
+            "summary": "(Playoffs) Grand Final: VFB vs BAN",
             "status": null,
             "opponents": [
                 {
@@ -28023,6 +28023,13 @@
                     "slug": "vfb-esports",
                     "acronym": "VFB",
                     "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137064/ezgif_58f816b45a39a4fc.png"
+                },
+                {
+                    "id": 139730,
+                    "name": " The Bandits Prime",
+                    "slug": "the-bandits-prime",
+                    "acronym": "BAN",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/139730/the_banditslogo_square.png"
                 }
             ],
             "leagueId": 5033,

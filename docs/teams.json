@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:51:07.280Z",
+  "generatedAt": "2026-12-12T14:38:24.025Z",
   "teams": [
     {
       "id": 139730,
@@ -126,15 +126,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/137057.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/137057.json"
-    },
-    {
-      "id": 139359,
-      "name": "Nothin'Here",
-      "slug": "nothin-here",
-      "acronym": "NH",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/139359/nothin_here_allmode.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139359.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139359.json"
     },
     {
       "id": 138127,
