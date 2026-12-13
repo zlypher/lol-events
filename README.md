@@ -13,7 +13,7 @@ The `.ical` files for all leagues are updated daily. The last update date can be
 
 ## Calendars by League
 
-Last update: 12.12.2026, 14:38
+Last update: 13.12.2026, 13:08
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -24,8 +24,6 @@ Last update: 12.12.2026, 14:38
 | - | Demacia Cup Global Invitational | https://zlypher.github.io/lol-events/cal/league-of-legends-demacia-cup-global-invitational.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4996/emea_masters_2023-png" alt="EMEA Masters Logo" width="24" height="24" /> | EMEA Masters | https://zlypher.github.io/lol-events/cal/league-of-legends-emea-masters.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4433/800px-hitpoint_masters_lightmode-png" alt="Hitpoint Masters Logo" width="24" height="24" /> | Hitpoint Masters | https://zlypher.github.io/lol-events/cal/league-of-legends-hitpoint-masters.ical
-| <img src="https://cdn-api.pandascore.co/images/league/image/5355/hellenic_legends_league_logo-png" alt="HLL Logo" width="24" height="24" /> | HLL | https://zlypher.github.io/lol-events/cal/league-of-legends-hll.ical
-| <img src="https://cdn-api.pandascore.co/images/league/image/293/lck_2021_logo-png" alt="LCK Logo" width="24" height="24" /> | LCK | https://zlypher.github.io/lol-events/cal/league-of-legends-lck-champions-korea.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4553/LCK_CL_logo.png" alt="LCK Challengers League Logo" width="24" height="24" /> | LCK Challengers League | https://zlypher.github.io/lol-events/cal/league-of-legends-lck-challengers-league.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5351/lcp_logo-png" alt="LCP Logo" width="24" height="24" /> | LCP | https://zlypher.github.io/lol-events/cal/league-of-legends-lcp.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4198/ezgif-7-4a96621112-png" alt="LCS Logo" width="24" height="24" /> | LCS | https://zlypher.github.io/lol-events/cal/league-of-legends-lcs.ical
@@ -48,7 +46,7 @@ Last update: 12.12.2026, 14:38
 | <img src="https://cdn-api.pandascore.co/images/league/image/297/worlds-png" alt="Worlds Logo" width="24" height="24" /> | Worlds | https://zlypher.github.io/lol-events/cal/league-of-legends-world-championship.ical
 
 <details>
-<summary>Inactive Leagues (108)</summary>
+<summary>Inactive Leagues (110)</summary>
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -93,6 +91,7 @@ Last update: 12.12.2026, 14:38
 | <img src="https://cdn-api.pandascore.co/images/league/image/4723/gll_2024_logo-png" alt="GLL Logo" width="24" height="24" /> | GLL | https://zlypher.github.io/lol-events/cal/league-of-legends-gll.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4180/GPL2017SpringLogo.png" alt="GPL Logo" width="24" height="24" /> | GPL | https://zlypher.github.io/lol-events/cal/league-of-legends-gpl.ical
 | - | Hitpoint Winter | https://zlypher.github.io/lol-events/cal/league-of-legends-hitopint-winter.ical
+| <img src="https://cdn-api.pandascore.co/images/league/image/5355/hellenic_legends_league_logo-png" alt="HLL Logo" width="24" height="24" /> | HLL | https://zlypher.github.io/lol-events/cal/league-of-legends-hll.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4483/Iberiancup2020.png" alt="Iberian Cup Logo" width="24" height="24" /> | Iberian Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-iberian-cup.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5007/735px-ignis_cup_lightmode-png" alt="Ignis Cup Logo" width="24" height="24" /> | Ignis Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-ignis-cup.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4788/intel_arabian_cup-png" alt="Intel Arabian Cup Logo" width="24" height="24" /> | Intel Arabian Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-intel-arabian-cup.ical
@@ -102,6 +101,7 @@ Last update: 12.12.2026, 14:38
 | <img src="https://cdn-api.pandascore.co/images/league/image/5210/kcx_3_allmode-png" alt="KCX3: Karmine Corp vs The World Logo" width="24" height="24" /> | KCX3: Karmine Corp vs The World | https://zlypher.github.io/lol-events/cal/league-of-legends-kcx3-karmine-corp-vs-the-world.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/2711/220px-2019_KeSPA_Cup.png" alt="KeSPA Cup Logo" width="24" height="24" /> | KeSPA Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-kespa-cup.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4916/la_comic_con_allmode-png" alt="LA Comic Con Invitational Logo" width="24" height="24" /> | LA Comic Con Invitational | https://zlypher.github.io/lol-events/cal/league-of-legends-la-comic-con-invitational.ical
+| <img src="https://cdn-api.pandascore.co/images/league/image/293/lck_2021_logo-png" alt="LCK Logo" width="24" height="24" /> | LCK | https://zlypher.github.io/lol-events/cal/league-of-legends-lck-champions-korea.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4786/lck_academy_series_2021_lightmode-png" alt="LCK Academy Logo" width="24" height="24" /> | LCK Academy | https://zlypher.github.io/lol-events/cal/league-of-legends-lck-academy-series.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4004/220px-LCL2020_logo.png" alt="LCL Logo" width="24" height="24" /> | LCL | https://zlypher.github.io/lol-events/cal/league-of-legends-lcl.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4539/800px-lco_lightmode-png" alt="LCO Logo" width="24" height="24" /> | LCO | https://zlypher.github.io/lol-events/cal/league-of-legends-lco.ical
@@ -165,14 +165,13 @@ Last update: 12.12.2026, 14:38
 
 ## Calendars by Team
 
-Last update: 12.12.2026, 14:38
+Last update: 13.12.2026, 13:08
 
 |                                                                                                                                                                                  | Team                               |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
 | <img src="https://cdn-api.pandascore.co/images/team/image/139730/the_banditslogo_square.png" alt=" The Bandits Prime Logo" width="24" height="24" /> |  The Bandits Prime | https://zlypher.github.io/lol-events/cal/team/139730.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/139729/babos_gaming_allmode.png" alt="Babos Gaming Logo" width="24" height="24" /> | Babos Gaming | https://zlypher.github.io/lol-events/cal/team/139729.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/1566/qw_yi_qu_j.png" alt="Bilibili Gaming Logo" width="24" height="24" /> | Bilibili Gaming | https://zlypher.github.io/lol-events/cal/team/1566.ical
-| <img src="https://cdn-api.pandascore.co/images/team/image/89/780px_detonatio_n_focus_me_2022_lightmode.png" alt="DetonatioN FocusMe Logo" width="24" height="24" /> | DetonatioN FocusMe | https://zlypher.github.io/lol-events/cal/team/89.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/135654/dkb_xperion_nx_tlogo_square.png" alt="DKB XPERION NXT Logo" width="24" height="24" /> | DKB XPERION NXT | https://zlypher.github.io/lol-events/cal/team/135654.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png" alt="Fnatic Logo" width="24" height="24" /> | Fnatic | https://zlypher.github.io/lol-events/cal/team/394.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/139705/330px_flag_of_france.svg.png" alt="France Logo" width="24" height="24" /> | France | https://zlypher.github.io/lol-events/cal/team/139705.ical
@@ -183,7 +182,6 @@ Last update: 12.12.2026, 14:38
 | <img src="https://cdn-api.pandascore.co/images/team/image/137577/mental_rushlogo_square.png" alt="Mental Rush Logo" width="24" height="24" /> | Mental Rush | https://zlypher.github.io/lol-events/cal/team/137577.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png" alt="Movistar KOI Logo" width="24" height="24" /> | Movistar KOI | https://zlypher.github.io/lol-events/cal/team/126536.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png" alt="Natus Vincere Logo" width="24" height="24" /> | Natus Vincere | https://zlypher.github.io/lol-events/cal/team/137057.ical
-| <img src="https://cdn-api.pandascore.co/images/team/image/138127/ezgif_5e268d1a7560187d.png" alt="Saigon Warriors Logo" width="24" height="24" /> | Saigon Warriors | https://zlypher.github.io/lol-events/cal/team/138127.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png" alt="Shifters Logo" width="24" height="24" /> | Shifters | https://zlypher.github.io/lol-events/cal/team/137726.ical
 | - | Six Tung Tung Tung Sahurs | https://zlypher.github.io/lol-events/cal/team/139640.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png" alt="SK Gaming Logo" width="24" height="24" /> | SK Gaming | https://zlypher.github.io/lol-events/cal/team/395.ical
@@ -209,7 +207,7 @@ See official steps here: [Sync your calendar with computer programs](https://sup
 
 ## Supported Leagues
 
-Last update: 12.12.2026, 14:38
+Last update: 13.12.2026, 13:08
 
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/296/all-star_2020_logo-png" alt="All-Star Logo" width="50" height="50" /></a>
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/5292/americas_challengers-png" alt="Americas Challengers Logo" width="50" height="50" /></a>

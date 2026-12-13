@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-12T14:38:29.450Z",
+    "generatedAt": "2026-12-13T13:08:00.574Z",
     "matches": {
         "3175": {
             "id": 3175,
@@ -28034,6 +28034,114 @@
             ],
             "leagueId": 5033,
             "leagueName": "Prime League 2nd Division"
+        },
+        "1871149": {
+            "id": 1871149,
+            "uid": "1871149@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-20T16:00:00.000Z",
+            "end": "2027-02-20T19:00:00.000Z",
+            "summary": "G2 vs Navi",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 88,
+                    "name": "G2 Esports",
+                    "slug": "g2-esports",
+                    "acronym": "G2",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+                },
+                {
+                    "id": 137057,
+                    "name": "Natus Vincere",
+                    "slug": "natus-vincere-league-of-legends",
+                    "acronym": "Navi",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1871150": {
+            "id": 1871150,
+            "uid": "1871150@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-20T18:15:00.000Z",
+            "end": "2027-02-20T21:15:00.000Z",
+            "summary": "VIT vs KC",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 115,
+                    "name": "Team Vitality",
+                    "slug": "vitality",
+                    "acronym": "VIT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+                },
+                {
+                    "id": 134078,
+                    "name": "Karmine Corp",
+                    "slug": "karmine-corp-academy",
+                    "acronym": "KC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1871151": {
+            "id": 1871151,
+            "uid": "1871151@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-21T16:00:00.000Z",
+            "end": "2027-02-21T19:00:00.000Z",
+            "summary": "Navi vs VIT",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 137057,
+                    "name": "Natus Vincere",
+                    "slug": "natus-vincere-league-of-legends",
+                    "acronym": "Navi",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+                },
+                {
+                    "id": 115,
+                    "name": "Team Vitality",
+                    "slug": "vitality",
+                    "acronym": "VIT",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
+        },
+        "1871152": {
+            "id": 1871152,
+            "uid": "1871152@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-21T18:15:00.000Z",
+            "end": "2027-02-21T21:15:00.000Z",
+            "summary": "KC vs G2",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 134078,
+                    "name": "Karmine Corp",
+                    "slug": "karmine-corp-academy",
+                    "acronym": "KC",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+                },
+                {
+                    "id": 88,
+                    "name": "G2 Esports",
+                    "slug": "g2-esports",
+                    "acronym": "G2",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+                }
+            ],
+            "leagueId": 4197,
+            "leagueName": "LEC"
         }
     }
 }

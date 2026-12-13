@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:38:24.025Z",
+  "generatedAt": "2026-12-13T13:07:55.150Z",
   "teams": [
     {
       "id": 139730,
@@ -27,15 +27,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/1566/qw_yi_qu_j.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/1566.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/1566.json"
-    },
-    {
-      "id": 89,
-      "name": "DetonatioN FocusMe",
-      "slug": "detonation-focusme",
-      "acronym": "DFM",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/89/780px_detonatio_n_focus_me_2022_lightmode.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/89.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/89.json"
     },
     {
       "id": 135654,
@@ -126,15 +117,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/137057.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/137057.json"
-    },
-    {
-      "id": 138127,
-      "name": "Saigon Warriors",
-      "slug": "saigon-warriors",
-      "acronym": "SGW",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/138127/ezgif_5e268d1a7560187d.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/138127.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/138127.json"
     },
     {
       "id": 137726,

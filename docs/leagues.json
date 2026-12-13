@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:38:24.025Z",
+  "generatedAt": "2026-12-13T13:07:55.150Z",
   "leagues": [
     {
       "id": 296,
@@ -489,7 +489,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-hll.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-hll.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4483,
@@ -589,7 +589,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lck-champions-korea.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lck-champions-korea.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4786,
