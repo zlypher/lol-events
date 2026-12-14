@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:07:55.150Z",
+  "generatedAt": "2026-12-14T13:49:34.650Z",
   "leagues": [
     {
       "id": 296,
@@ -839,7 +839,7 @@
       "url": "https://lplol.pt/",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lplol.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lplol.json",
-      "active": true
+      "active": false
     },
     {
       "id": 5048,

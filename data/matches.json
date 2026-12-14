@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-13T13:08:00.574Z",
+    "generatedAt": "2026-12-14T13:49:39.827Z",
     "matches": {
         "3175": {
             "id": 3175,
@@ -27984,10 +27984,10 @@
         "1861421": {
             "id": 1861421,
             "uid": "1861421@zlypher.github.io",
-            "sequence": 1,
+            "sequence": 2,
             "start": "2026-12-11T17:00:00.000Z",
             "end": "2026-12-11T22:00:00.000Z",
-            "summary": "(Playoffs) Lower Bracket Final: DKB vs BAN",
+            "summary": "(Playoffs) Lower Bracket Final: DKB vs BAN vs VFB",
             "status": null,
             "opponents": [
                 {
@@ -28003,6 +28003,13 @@
                     "slug": "the-bandits-prime",
                     "acronym": "BAN",
                     "imageUrl": "https://cdn-api.pandascore.co/images/team/image/139730/the_banditslogo_square.png"
+                },
+                {
+                    "id": 137064,
+                    "name": "VfB eSports",
+                    "slug": "vfb-esports",
+                    "acronym": "VFB",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/137064/ezgif_58f816b45a39a4fc.png"
                 }
             ],
             "leagueId": 5033,
