@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:49:34.650Z",
+  "generatedAt": "2026-12-15T19:23:39.234Z",
   "teams": [
     {
       "id": 139730,
@@ -18,15 +18,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/139729/babos_gaming_allmode.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139729.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139729.json"
-    },
-    {
-      "id": 1566,
-      "name": "Bilibili Gaming",
-      "slug": "bilibili-gaming",
-      "acronym": "BLG",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/1566/qw_yi_qu_j.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/1566.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/1566.json"
     },
     {
       "id": 135654,
@@ -63,15 +54,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/88.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/88.json"
-    },
-    {
-      "id": 2882,
-      "name": "Gen.G",
-      "slug": "geng",
-      "acronym": "GEN",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/2882/699px_gen.g_esports_2026_allmode.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/2882.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/2882.json"
     },
     {
       "id": 134068,

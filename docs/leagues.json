@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:49:34.650Z",
+  "generatedAt": "2026-12-15T19:23:39.234Z",
   "leagues": [
     {
       "id": 296,
@@ -179,7 +179,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-circuito-desafiante.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-circuito-desafiante.json",
-      "active": true
+      "active": false
     },
     {
       "id": 5489,
@@ -609,7 +609,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lck-challengers-league.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lck-challengers-league.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4004,
