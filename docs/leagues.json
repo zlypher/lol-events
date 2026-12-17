@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:40:16.167Z",
+  "generatedAt": "2026-12-17T05:38:14.037Z",
   "leagues": [
     {
       "id": 296,
@@ -729,7 +729,7 @@
       "url": "http://www.lollfl.com/",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lfl.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lfl.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4743,
@@ -1009,7 +1009,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-nlc.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-nlc.json",
-      "active": true
+      "active": false
     },
     {
       "id": 5418,
