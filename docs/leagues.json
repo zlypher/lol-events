@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:38:14.037Z",
+  "generatedAt": "2026-12-18T05:01:18.858Z",
   "leagues": [
     {
       "id": 296,
@@ -39,7 +39,7 @@
       "url": "https://iac.leagueoflegends.com/en",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-arabian-league.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-arabian-league.json",
-      "active": true
+      "active": false
     },
     {
       "id": 5439,
@@ -1089,7 +1089,7 @@
       "url": "https://www.primeleague.gg/de/start",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-prime-league-pro-division.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-prime-league-pro-division.json",
-      "active": true
+      "active": false
     },
     {
       "id": 5033,
@@ -1229,7 +1229,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-road-of-legends.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-road-of-legends.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4783,

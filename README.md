@@ -13,11 +13,10 @@ The `.ical` files for all leagues are updated daily. The last update date can be
 
 ## Calendars by League
 
-Last update: 17.12.2026, 05:38
+Last update: 18.12.2026, 05:01
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
-| <img src="https://cdn-api.pandascore.co/images/league/image/4962/arabian_league-png" alt="Arabian League Logo" width="24" height="24" /> | Arabian League | https://zlypher.github.io/lol-events/cal/league-of-legends-arabian-league.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5012/asian_game_2022_logo-png" alt="Asian Games Logo" width="24" height="24" /> | Asian Games | https://zlypher.github.io/lol-events/cal/league-of-legends-asian-games.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/302/CBLOL_2021_Logo.png" alt="CBLOL Logo" width="24" height="24" /> | CBLOL | https://zlypher.github.io/lol-events/cal/league-of-legends-cblol-brazil.ical
 | - | Demacia Cup Global Invitational | https://zlypher.github.io/lol-events/cal/league-of-legends-demacia-cup-global-invitational.ical
@@ -31,23 +30,22 @@ Last update: 17.12.2026, 05:38
 | <img src="https://cdn-api.pandascore.co/images/league/image/5211/lit_2024_logo-png" alt="LIT Logo" width="24" height="24" /> | LIT | https://zlypher.github.io/lol-events/cal/league-of-legends-lit.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/294/lpl_2020-png" alt="LPL Logo" width="24" height="24" /> | LPL | https://zlypher.github.io/lol-events/cal/league-of-legends-lpl-china.ical
 | - | Nova Series | https://zlypher.github.io/lol-events/cal/league-of-legends-nova-series.ical
-| <img src="https://cdn-api.pandascore.co/images/league/image/4302/440px-prime_league_lightmode-png" alt="Prime League 1st Division Logo" width="24" height="24" /> | Prime League 1st Division | https://zlypher.github.io/lol-events/cal/league-of-legends-prime-league-pro-division.ical
 | - | Prime League 2nd Division | https://zlypher.github.io/lol-events/cal/league-of-legends-prime-league-2nd-division.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5184/red_bull_league_of_its_own_allmode-png" alt="Red Bull League of Its Own Logo" width="24" height="24" /> | Red Bull League of Its Own | https://zlypher.github.io/lol-events/cal/league-of-legends-red-bull-league-of-its-own.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5358/rift_legends_icon_allmode-png" alt="Rift Legends Logo" width="24" height="24" /> | Rift Legends | https://zlypher.github.io/lol-events/cal/league-of-legends-rift-legends.ical
-| <img src="https://cdn-api.pandascore.co/images/league/image/5366/transip_road_of_legends_logo-png" alt="Road Of Legends Logo" width="24" height="24" /> | Road Of Legends | https://zlypher.github.io/lol-events/cal/league-of-legends-road-of-legends.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4141/800px-vietnam_championship_series_2023_lightmode-png-png" alt="VCS Logo" width="24" height="24" /> | VCS | https://zlypher.github.io/lol-events/cal/league-of-legends-vcs.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5558/ezgif-7ec1465c1faa44c5-png" alt="World Star Challengers Invitational Logo" width="24" height="24" /> | World Star Challengers Invitational | https://zlypher.github.io/lol-events/cal/league-of-legends-world-star-challengers-invitational.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/297/worlds-png" alt="Worlds Logo" width="24" height="24" /> | Worlds | https://zlypher.github.io/lol-events/cal/league-of-legends-world-championship.ical
 
 <details>
-<summary>Inactive Leagues (115)</summary>
+<summary>Inactive Leagues (118)</summary>
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
 | <img src="https://cdn-api.pandascore.co/images/league/image/296/all-star_2020_logo-png" alt="All-Star Logo" width="24" height="24" /> | All-Star | https://zlypher.github.io/lol-events/cal/league-of-legends-all-star.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5292/americas_challengers-png" alt="Americas Challengers Logo" width="24" height="24" /> | Americas Challengers | https://zlypher.github.io/lol-events/cal/league-of-legends-americas-challengers.ical
 | - | Americas Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-americas-cup.ical
+| <img src="https://cdn-api.pandascore.co/images/league/image/4962/arabian_league-png" alt="Arabian League Logo" width="24" height="24" /> | Arabian League | https://zlypher.github.io/lol-events/cal/league-of-legends-arabian-league.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5439/900px-asia_invitational_lightmode-png" alt="Asia Invitational Logo" width="24" height="24" /> | Asia Invitational | https://zlypher.github.io/lol-events/cal/league-of-legends-asia-invitational.ical
 | - | Asia Masters | https://zlypher.github.io/lol-events/cal/league-of-legends-asia-masters.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4864/asci_2022_logo-png" alt="Asia Star Challengers Invitational Logo" width="24" height="24" /> | Asia Star Challengers Invitational | https://zlypher.github.io/lol-events/cal/league-of-legends-asia-star-challengers-invitational.ical
@@ -139,6 +137,7 @@ Last update: 17.12.2026, 05:38
 | <img src="https://cdn-api.pandascore.co/images/league/image/4288/PCS_logo_full.png" alt="PCS Logo" width="24" height="24" /> | PCS | https://zlypher.github.io/lol-events/cal/league-of-legends-pcs.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4405/494px-pg_nationals_2021_icon_allmode-png" alt="PG Nationals Logo" width="24" height="24" /> | PG Nationals | https://zlypher.github.io/lol-events/cal/league-of-legends-pg-nationals.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4263/800px-FE_PLE_Logo.png" alt="Polska Liga Esportowa Logo" width="24" height="24" /> | Polska Liga Esportowa | https://zlypher.github.io/lol-events/cal/league-of-legends-polska-liga-esportowa.ical
+| <img src="https://cdn-api.pandascore.co/images/league/image/4302/440px-prime_league_lightmode-png" alt="Prime League 1st Division Logo" width="24" height="24" /> | Prime League 1st Division | https://zlypher.github.io/lol-events/cal/league-of-legends-prime-league-pro-division.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4899/strauss_prime_leaguelogo_square-png" alt="Prime League Super Cup Logo" width="24" height="24" /> | Prime League Super Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-prime-league-super-cup.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5141/440px-prime_league_lightmode-png" alt="Prime Pokal Logo" width="24" height="24" /> | Prime Pokal | https://zlypher.github.io/lol-events/cal/league-of-legends-prime-pokal.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4392/Pulsefire_Cup_2020.png" alt="Pulsefire Cup Logo" width="24" height="24" /> | Pulsefire Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-pulsefire-cup.ical
@@ -149,6 +148,7 @@ Last update: 17.12.2026, 05:38
 | <img src="https://cdn-api.pandascore.co/images/league/image/2132/Rift_Rivals_LCL-TCL.png" alt="Rift Rivals: LCL vs. TCL Logo" width="24" height="24" /> | Rift Rivals: LCL vs. TCL | https://zlypher.github.io/lol-events/cal/league-of-legends-rift-rivals-tr-vs-cis.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4143/143px-GreenRift2018.png" alt="Rift Rivals: LCL vs. TCL vs. VCS Logo" width="24" height="24" /> | Rift Rivals: LCL vs. TCL vs. VCS | https://zlypher.github.io/lol-events/cal/league-of-legends-rift-rivals-lcl-vs-tcl-vs-vcs.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/2107/213px-BlueRift2018.png" alt="Rift Rivals: NA vs. EU Logo" width="24" height="24" /> | Rift Rivals: NA vs. EU | https://zlypher.github.io/lol-events/cal/league-of-legends-rift-rivals.ical
+| <img src="https://cdn-api.pandascore.co/images/league/image/5366/transip_road_of_legends_logo-png" alt="Road Of Legends Logo" width="24" height="24" /> | Road Of Legends | https://zlypher.github.io/lol-events/cal/league-of-legends-road-of-legends.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4783/Sea_Games_31.png" alt="SEA Games Logo" width="24" height="24" /> | SEA Games | https://zlypher.github.io/lol-events/cal/league-of-legends-sea-games.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4953/ezgif-3-0d13af5176-png" alt="Season Kickoff Logo" width="24" height="24" /> | Season Kickoff | https://zlypher.github.io/lol-events/cal/league-of-legends-season-kickoff.ical
 | - | Sigma Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-sigma-cup.ical
@@ -165,7 +165,7 @@ Last update: 17.12.2026, 05:38
 
 ## Calendars by Team
 
-Last update: 17.12.2026, 05:38
+Last update: 18.12.2026, 05:01
 
 |                                                                                                                                                                                  | Team                               |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -205,7 +205,7 @@ See official steps here: [Sync your calendar with computer programs](https://sup
 
 ## Supported Leagues
 
-Last update: 17.12.2026, 05:38
+Last update: 18.12.2026, 05:01
 
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/296/all-star_2020_logo-png" alt="All-Star Logo" width="50" height="50" /></a>
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/5292/americas_challengers-png" alt="Americas Challengers Logo" width="50" height="50" /></a>
