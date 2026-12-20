@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:54:32.005Z",
+  "generatedAt": "2026-12-20T04:44:14.956Z",
   "leagues": [
     {
       "id": 296,
@@ -779,7 +779,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lit.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lit.json",
-      "active": true
+      "active": false
     },
     {
       "id": 2092,
@@ -829,7 +829,7 @@
       "url": "http://www.lolesports.com/en_US/lpl-china",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lpl-china.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-lpl-china.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4407,
@@ -1149,7 +1149,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-rift-legends.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-rift-legends.json",
-      "active": true
+      "active": false
     },
     {
       "id": 2133,
