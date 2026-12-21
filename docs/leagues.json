@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:44:14.956Z",
+  "generatedAt": "2026-12-21T05:14:58.172Z",
   "leagues": [
     {
       "id": 296,
@@ -469,7 +469,7 @@
       "url": "https://hitpoint.cz/",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-hitpoint-masters.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-hitpoint-masters.json",
-      "active": true
+      "active": false
     },
     {
       "id": 5301,

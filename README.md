@@ -13,7 +13,7 @@ The `.ical` files for all leagues are updated daily. The last update date can be
 
 ## Calendars by League
 
-Last update: 20.12.2026, 04:44
+Last update: 21.12.2026, 05:15
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -21,7 +21,6 @@ Last update: 20.12.2026, 04:44
 | <img src="https://cdn-api.pandascore.co/images/league/image/302/CBLOL_2021_Logo.png" alt="CBLOL Logo" width="24" height="24" /> | CBLOL | https://zlypher.github.io/lol-events/cal/league-of-legends-cblol-brazil.ical
 | - | Demacia Cup Global Invitational | https://zlypher.github.io/lol-events/cal/league-of-legends-demacia-cup-global-invitational.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4996/emea_masters_2023-png" alt="EMEA Masters Logo" width="24" height="24" /> | EMEA Masters | https://zlypher.github.io/lol-events/cal/league-of-legends-emea-masters.ical
-| <img src="https://cdn-api.pandascore.co/images/league/image/4433/800px-hitpoint_masters_lightmode-png" alt="Hitpoint Masters Logo" width="24" height="24" /> | Hitpoint Masters | https://zlypher.github.io/lol-events/cal/league-of-legends-hitpoint-masters.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5351/lcp_logo-png" alt="LCP Logo" width="24" height="24" /> | LCP | https://zlypher.github.io/lol-events/cal/league-of-legends-lcp.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4198/ezgif-7-4a96621112-png" alt="LCS Logo" width="24" height="24" /> | LCS | https://zlypher.github.io/lol-events/cal/league-of-legends-lcs.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4197/lec_2023-png" alt="LEC Logo" width="24" height="24" /> | LEC | https://zlypher.github.io/lol-events/cal/league-of-legends-lec.ical
@@ -35,7 +34,7 @@ Last update: 20.12.2026, 04:44
 | <img src="https://cdn-api.pandascore.co/images/league/image/297/worlds-png" alt="Worlds Logo" width="24" height="24" /> | Worlds | https://zlypher.github.io/lol-events/cal/league-of-legends-world-championship.ical
 
 <details>
-<summary>Inactive Leagues (121)</summary>
+<summary>Inactive Leagues (122)</summary>
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -81,6 +80,7 @@ Last update: 20.12.2026, 04:44
 | <img src="https://cdn-api.pandascore.co/images/league/image/5461/gameon_logo-webp" alt="GAMEON Revival Logo" width="24" height="24" /> | GAMEON Revival | https://zlypher.github.io/lol-events/cal/league-of-legends-gameon-revival.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4723/gll_2024_logo-png" alt="GLL Logo" width="24" height="24" /> | GLL | https://zlypher.github.io/lol-events/cal/league-of-legends-gll.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4180/GPL2017SpringLogo.png" alt="GPL Logo" width="24" height="24" /> | GPL | https://zlypher.github.io/lol-events/cal/league-of-legends-gpl.ical
+| <img src="https://cdn-api.pandascore.co/images/league/image/4433/800px-hitpoint_masters_lightmode-png" alt="Hitpoint Masters Logo" width="24" height="24" /> | Hitpoint Masters | https://zlypher.github.io/lol-events/cal/league-of-legends-hitpoint-masters.ical
 | - | Hitpoint Winter | https://zlypher.github.io/lol-events/cal/league-of-legends-hitopint-winter.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5355/hellenic_legends_league_logo-png" alt="HLL Logo" width="24" height="24" /> | HLL | https://zlypher.github.io/lol-events/cal/league-of-legends-hll.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4483/Iberiancup2020.png" alt="Iberian Cup Logo" width="24" height="24" /> | Iberian Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-iberian-cup.ical
@@ -165,7 +165,7 @@ Last update: 20.12.2026, 04:44
 
 ## Calendars by Team
 
-Last update: 20.12.2026, 04:44
+Last update: 21.12.2026, 05:15
 
 |                                                                                                                                                                                  | Team                               |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -205,7 +205,7 @@ See official steps here: [Sync your calendar with computer programs](https://sup
 
 ## Supported Leagues
 
-Last update: 20.12.2026, 04:44
+Last update: 21.12.2026, 05:15
 
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/296/all-star_2020_logo-png" alt="All-Star Logo" width="50" height="50" /></a>
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/5292/americas_challengers-png" alt="Americas Challengers Logo" width="50" height="50" /></a>
