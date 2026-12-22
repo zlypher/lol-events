@@ -13,7 +13,7 @@ The `.ical` files for all leagues are updated daily. The last update date can be
 
 ## Calendars by League
 
-Last update: 21.12.2026, 05:15
+Last update: 22.12.2026, 06:31
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -165,7 +165,7 @@ Last update: 21.12.2026, 05:15
 
 ## Calendars by Team
 
-Last update: 21.12.2026, 05:15
+Last update: 22.12.2026, 06:31
 
 |                                                                                                                                                                                  | Team                               |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -177,11 +177,9 @@ Last update: 21.12.2026, 05:15
 | <img src="https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png" alt="G2 Esports Logo" width="24" height="24" /> | G2 Esports | https://zlypher.github.io/lol-events/cal/team/88.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png" alt="GIANTX Logo" width="24" height="24" /> | GIANTX | https://zlypher.github.io/lol-events/cal/team/134068.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png" alt="Karmine Corp Logo" width="24" height="24" /> | Karmine Corp | https://zlypher.github.io/lol-events/cal/team/134078.ical
-| <img src="https://cdn-api.pandascore.co/images/team/image/137577/mental_rushlogo_square.png" alt="Mental Rush Logo" width="24" height="24" /> | Mental Rush | https://zlypher.github.io/lol-events/cal/team/137577.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png" alt="Movistar KOI Logo" width="24" height="24" /> | Movistar KOI | https://zlypher.github.io/lol-events/cal/team/126536.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png" alt="Natus Vincere Logo" width="24" height="24" /> | Natus Vincere | https://zlypher.github.io/lol-events/cal/team/137057.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png" alt="Shifters Logo" width="24" height="24" /> | Shifters | https://zlypher.github.io/lol-events/cal/team/137726.ical
-| - | Six Tung Tung Tung Sahurs | https://zlypher.github.io/lol-events/cal/team/139640.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png" alt="SK Gaming Logo" width="24" height="24" /> | SK Gaming | https://zlypher.github.io/lol-events/cal/team/395.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/137170/175px_sk_gaming_2003_lightmode.png" alt="SK Gaming Avarosa Logo" width="24" height="24" /> | SK Gaming Avarosa | https://zlypher.github.io/lol-events/cal/team/137170.ical
 | <img src="https://cdn-api.pandascore.co/images/team/image/139706/3840px_flag_of_spain__civil_.svg.png" alt="Spain Logo" width="24" height="24" /> | Spain | https://zlypher.github.io/lol-events/cal/team/139706.ical
@@ -205,7 +203,7 @@ See official steps here: [Sync your calendar with computer programs](https://sup
 
 ## Supported Leagues
 
-Last update: 21.12.2026, 05:15
+Last update: 22.12.2026, 06:31
 
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/296/all-star_2020_logo-png" alt="All-Star Logo" width="50" height="50" /></a>
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/5292/americas_challengers-png" alt="Americas Challengers Logo" width="50" height="50" /></a>

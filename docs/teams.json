@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:14:58.172Z",
+  "generatedAt": "2026-12-22T06:31:32.818Z",
   "teams": [
     {
       "id": 139730,
@@ -74,15 +74,6 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/134078.json"
     },
     {
-      "id": 137577,
-      "name": "Mental Rush",
-      "slug": "mental-rush",
-      "acronym": "MR",
-      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/137577/mental_rushlogo_square.png",
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/137577.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/137577.json"
-    },
-    {
       "id": 126536,
       "name": "Movistar KOI",
       "slug": "mad-lions-league-of-legends",
@@ -108,15 +99,6 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/137726.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/137726.json"
-    },
-    {
-      "id": 139640,
-      "name": "Six Tung Tung Tung Sahurs",
-      "slug": "six-tung-tung-tung-sahurs",
-      "acronym": "6TT",
-      "logoUrl": null,
-      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139640.ical",
-      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139640.json"
     },
     {
       "id": 395,
