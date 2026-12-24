@@ -15,12 +15,12 @@ SUMMARY:[Prime League 2nd Division] (Playoffs) Lower Bracket Semifinals: B
 END:VEVENT
 BEGIN:VEVENT
 UID:1861421@zlypher.github.io
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261211T170000Z
 DTSTART:20261211T170000Z
 DTEND:20261211T220000Z
 SUMMARY:[Prime League 2nd Division] (Playoffs) Lower Bracket Final: DKB vs
-  BAN vs VFB
+  BAN
 END:VEVENT
 BEGIN:VEVENT
 UID:1861422@zlypher.github.io
