@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:42:42.536Z",
+  "generatedAt": "2026-12-26T05:38:02.120Z",
   "leagues": [
     {
       "id": 296,
@@ -719,7 +719,7 @@
       "url": null,
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-les.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/league-of-legends-les.json",
-      "active": true
+      "active": false
     },
     {
       "id": 4292,

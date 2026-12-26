@@ -13,7 +13,7 @@ The `.ical` files for all leagues are updated daily. The last update date can be
 
 ## Calendars by League
 
-Last update: 25.12.2026, 05:42
+Last update: 26.12.2026, 05:38
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -24,7 +24,6 @@ Last update: 25.12.2026, 05:42
 | <img src="https://cdn-api.pandascore.co/images/league/image/5351/lcp_logo-png" alt="LCP Logo" width="24" height="24" /> | LCP | https://zlypher.github.io/lol-events/cal/league-of-legends-lcp.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4198/ezgif-7-4a96621112-png" alt="LCS Logo" width="24" height="24" /> | LCS | https://zlypher.github.io/lol-events/cal/league-of-legends-lcs.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4197/lec_2023-png" alt="LEC Logo" width="24" height="24" /> | LEC | https://zlypher.github.io/lol-events/cal/league-of-legends-lec.ical
-| <img src="https://cdn-api.pandascore.co/images/league/image/5496/1200px-les_full_allmode-png" alt="LES Logo" width="24" height="24" /> | LES | https://zlypher.github.io/lol-events/cal/league-of-legends-les.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5433/900px-league_of_legends_game_changers_rising_lightmode-png(2)" alt="LGC Rising Logo" width="24" height="24" /> | LGC Rising | https://zlypher.github.io/lol-events/cal/league-of-legends-lgc-rising.ical
 | - | Nova Series | https://zlypher.github.io/lol-events/cal/league-of-legends-nova-series.ical
 | - | Prime League 2nd Division | https://zlypher.github.io/lol-events/cal/league-of-legends-prime-league-2nd-division.ical
@@ -34,7 +33,7 @@ Last update: 25.12.2026, 05:42
 | <img src="https://cdn-api.pandascore.co/images/league/image/297/worlds-png" alt="Worlds Logo" width="24" height="24" /> | Worlds | https://zlypher.github.io/lol-events/cal/league-of-legends-world-championship.ical
 
 <details>
-<summary>Inactive Leagues (122)</summary>
+<summary>Inactive Leagues (123)</summary>
 
 |                                                                                                                                                                                  | League                             |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -102,6 +101,7 @@ Last update: 25.12.2026, 05:42
 | <img src="https://cdn-api.pandascore.co/images/league/image/4226/800px-ldl_2022_allmode_full-png" alt="LDL Logo" width="24" height="24" /> | LDL | https://zlypher.github.io/lol-events/cal/league-of-legends-ldl.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/2063/league-of-legends-league-of-origin-9s87nnza.png" alt="League of Origin Logo" width="24" height="24" /> | League of Origin | https://zlypher.github.io/lol-events/cal/league-of-legends-league-of-legends-league-of-origin.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/5248/legend_cup-png" alt="Legends Cup Logo" width="24" height="24" /> | Legends Cup | https://zlypher.github.io/lol-events/cal/league-of-legends-legends-cup.ical
+| <img src="https://cdn-api.pandascore.co/images/league/image/5496/1200px-les_full_allmode-png" alt="LES Logo" width="24" height="24" /> | LES | https://zlypher.github.io/lol-events/cal/league-of-legends-les.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4292/1200px-LFL_Logo_2020.png" alt="LFL Logo" width="24" height="24" /> | LFL | https://zlypher.github.io/lol-events/cal/league-of-legends-lfl.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4743/LFL_Division_2.png" alt="LFL Division 2 Logo" width="24" height="24" /> | LFL Division 2 | https://zlypher.github.io/lol-events/cal/league-of-legends-lfl-division-2.ical
 | <img src="https://cdn-api.pandascore.co/images/league/image/4789/liga_honor_entel-png" alt="LHE Logo" width="24" height="24" /> | LHE | https://zlypher.github.io/lol-events/cal/league-of-legends-entel-honor-league.ical
@@ -165,7 +165,7 @@ Last update: 25.12.2026, 05:42
 
 ## Calendars by Team
 
-Last update: 25.12.2026, 05:42
+Last update: 26.12.2026, 05:38
 
 |                                                                                                                                                                                  | Team                               |                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -203,7 +203,7 @@ See official steps here: [Sync your calendar with computer programs](https://sup
 
 ## Supported Leagues
 
-Last update: 25.12.2026, 05:42
+Last update: 26.12.2026, 05:38
 
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/296/all-star_2020_logo-png" alt="All-Star Logo" width="50" height="50" /></a>
 <a href="null" target="_blank"><img src="https://cdn-api.pandascore.co/images/league/image/5292/americas_challengers-png" alt="Americas Challengers Logo" width="50" height="50" /></a>
