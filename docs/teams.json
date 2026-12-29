@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:58:21.953Z",
+  "generatedAt": "2026-12-29T06:55:19.321Z",
   "teams": [
     {
       "id": 139730,
@@ -29,6 +29,15 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/135654.json"
     },
     {
+      "id": 136357,
+      "name": "Fluxo W7M",
+      "slug": "fluxo-w7m",
+      "acronym": "FXW7",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/136357.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/136357.json"
+    },
+    {
       "id": 394,
       "name": "Fnatic",
       "slug": "fnatic",
@@ -45,6 +54,15 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/139705/330px_flag_of_france.svg.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/139705.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/139705.json"
+    },
+    {
+      "id": 126688,
+      "name": "FURIA Esports",
+      "slug": "furia-uppercut",
+      "acronym": "FUR",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/126688.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/126688.json"
     },
     {
       "id": 88,
@@ -65,6 +83,15 @@
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/134068.json"
     },
     {
+      "id": 136646,
+      "name": "KaBuM! Ilha das Lendas",
+      "slug": "kabum-ilha-das-lendas",
+      "acronym": "KBM",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/136646.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/136646.json"
+    },
+    {
       "id": 134078,
       "name": "Karmine Corp",
       "slug": "karmine-corp-academy",
@@ -72,6 +99,33 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/134078.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/134078.json"
+    },
+    {
+      "id": 132315,
+      "name": "Keyd Stars",
+      "slug": "vivo-keyd-stars",
+      "acronym": "VKS",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/132315.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/132315.json"
+    },
+    {
+      "id": 133796,
+      "name": "LOS",
+      "slug": "los",
+      "acronym": "LOS",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/133796.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/133796.json"
+    },
+    {
+      "id": 128313,
+      "name": "LOUD",
+      "slug": "loud",
+      "acronym": "LLL",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/128313.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/128313.json"
     },
     {
       "id": 126536,
@@ -90,6 +144,24 @@
       "logoUrl": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png",
       "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/137057.ical",
       "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/137057.json"
+    },
+    {
+      "id": 94,
+      "name": "paiN Gaming",
+      "slug": "pain-gaming",
+      "acronym": "PNG",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/94.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/94.json"
+    },
+    {
+      "id": 161,
+      "name": "RED Canids",
+      "slug": "red-canids",
+      "acronym": "RED",
+      "logoUrl": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png",
+      "calendarUrl": "https://zlypher.github.io/lol-events/cal/team/161.ical",
+      "jsonUrl": "https://zlypher.github.io/lol-events/cal/team/161.json"
     },
     {
       "id": 137726,

@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-28T05:58:27.150Z",
+    "generatedAt": "2026-12-29T06:55:24.931Z",
     "matches": {
         "3175": {
             "id": 3175,
@@ -28142,6 +28142,798 @@
             ],
             "leagueId": 4197,
             "leagueName": "LEC"
+        },
+        "1900955": {
+            "id": 1900955,
+            "uid": "1900955@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-23T16:00:00.000Z",
+            "end": "2027-01-23T17:00:00.000Z",
+            "summary": "LOS vs FUR",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 133796,
+                    "name": "LOS",
+                    "slug": "los",
+                    "acronym": "LOS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png"
+                },
+                {
+                    "id": 126688,
+                    "name": "FURIA Esports",
+                    "slug": "furia-uppercut",
+                    "acronym": "FUR",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900956": {
+            "id": 1900956,
+            "uid": "1900956@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-23T17:00:00.000Z",
+            "end": "2027-01-23T18:00:00.000Z",
+            "summary": "KBM vs PNG",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 136646,
+                    "name": "KaBuM! Ilha das Lendas",
+                    "slug": "kabum-ilha-das-lendas",
+                    "acronym": "KBM",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png"
+                },
+                {
+                    "id": 94,
+                    "name": "paiN Gaming",
+                    "slug": "pain-gaming",
+                    "acronym": "PNG",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900957": {
+            "id": 1900957,
+            "uid": "1900957@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-23T18:00:00.000Z",
+            "end": "2027-01-23T19:00:00.000Z",
+            "summary": "FXW7 vs VKS",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 136357,
+                    "name": "Fluxo W7M",
+                    "slug": "fluxo-w7m",
+                    "acronym": "FXW7",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png"
+                },
+                {
+                    "id": 132315,
+                    "name": "Keyd Stars",
+                    "slug": "vivo-keyd-stars",
+                    "acronym": "VKS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900958": {
+            "id": 1900958,
+            "uid": "1900958@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-23T19:00:00.000Z",
+            "end": "2027-01-23T20:00:00.000Z",
+            "summary": "LLL vs PNG",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 128313,
+                    "name": "LOUD",
+                    "slug": "loud",
+                    "acronym": "LLL",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png"
+                },
+                {
+                    "id": 94,
+                    "name": "paiN Gaming",
+                    "slug": "pain-gaming",
+                    "acronym": "PNG",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900959": {
+            "id": 1900959,
+            "uid": "1900959@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-23T20:00:00.000Z",
+            "end": "2027-01-23T21:00:00.000Z",
+            "summary": "RED vs VKS",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 161,
+                    "name": "RED Canids",
+                    "slug": "red-canids",
+                    "acronym": "RED",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png"
+                },
+                {
+                    "id": 132315,
+                    "name": "Keyd Stars",
+                    "slug": "vivo-keyd-stars",
+                    "acronym": "VKS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900960": {
+            "id": 1900960,
+            "uid": "1900960@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-24T16:00:00.000Z",
+            "end": "2027-01-24T17:00:00.000Z",
+            "summary": "FUR vs LLL",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 126688,
+                    "name": "FURIA Esports",
+                    "slug": "furia-uppercut",
+                    "acronym": "FUR",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png"
+                },
+                {
+                    "id": 128313,
+                    "name": "LOUD",
+                    "slug": "loud",
+                    "acronym": "LLL",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900961": {
+            "id": 1900961,
+            "uid": "1900961@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-24T17:00:00.000Z",
+            "end": "2027-01-24T18:00:00.000Z",
+            "summary": "PNG vs FXW7",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 94,
+                    "name": "paiN Gaming",
+                    "slug": "pain-gaming",
+                    "acronym": "PNG",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png"
+                },
+                {
+                    "id": 136357,
+                    "name": "Fluxo W7M",
+                    "slug": "fluxo-w7m",
+                    "acronym": "FXW7",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900962": {
+            "id": 1900962,
+            "uid": "1900962@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-24T18:00:00.000Z",
+            "end": "2027-01-24T19:00:00.000Z",
+            "summary": "LLL vs RED",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 128313,
+                    "name": "LOUD",
+                    "slug": "loud",
+                    "acronym": "LLL",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png"
+                },
+                {
+                    "id": 161,
+                    "name": "RED Canids",
+                    "slug": "red-canids",
+                    "acronym": "RED",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900963": {
+            "id": 1900963,
+            "uid": "1900963@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-24T19:00:00.000Z",
+            "end": "2027-01-24T20:00:00.000Z",
+            "summary": "VKS vs LOS",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 132315,
+                    "name": "Keyd Stars",
+                    "slug": "vivo-keyd-stars",
+                    "acronym": "VKS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png"
+                },
+                {
+                    "id": 133796,
+                    "name": "LOS",
+                    "slug": "los",
+                    "acronym": "LOS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900964": {
+            "id": 1900964,
+            "uid": "1900964@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-24T20:00:00.000Z",
+            "end": "2027-01-24T21:00:00.000Z",
+            "summary": "FXW7 vs KBM",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 136357,
+                    "name": "Fluxo W7M",
+                    "slug": "fluxo-w7m",
+                    "acronym": "FXW7",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png"
+                },
+                {
+                    "id": 136646,
+                    "name": "KaBuM! Ilha das Lendas",
+                    "slug": "kabum-ilha-das-lendas",
+                    "acronym": "KBM",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900965": {
+            "id": 1900965,
+            "uid": "1900965@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-30T16:00:00.000Z",
+            "end": "2027-01-30T17:00:00.000Z",
+            "summary": "PNG vs VKS",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 94,
+                    "name": "paiN Gaming",
+                    "slug": "pain-gaming",
+                    "acronym": "PNG",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png"
+                },
+                {
+                    "id": 132315,
+                    "name": "Keyd Stars",
+                    "slug": "vivo-keyd-stars",
+                    "acronym": "VKS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900966": {
+            "id": 1900966,
+            "uid": "1900966@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-30T17:00:00.000Z",
+            "end": "2027-01-30T18:00:00.000Z",
+            "summary": "RED vs FUR",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 161,
+                    "name": "RED Canids",
+                    "slug": "red-canids",
+                    "acronym": "RED",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png"
+                },
+                {
+                    "id": 126688,
+                    "name": "FURIA Esports",
+                    "slug": "furia-uppercut",
+                    "acronym": "FUR",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900967": {
+            "id": 1900967,
+            "uid": "1900967@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-30T18:00:00.000Z",
+            "end": "2027-01-30T19:00:00.000Z",
+            "summary": "KBM vs LLL",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 136646,
+                    "name": "KaBuM! Ilha das Lendas",
+                    "slug": "kabum-ilha-das-lendas",
+                    "acronym": "KBM",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png"
+                },
+                {
+                    "id": 128313,
+                    "name": "LOUD",
+                    "slug": "loud",
+                    "acronym": "LLL",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900968": {
+            "id": 1900968,
+            "uid": "1900968@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-30T19:00:00.000Z",
+            "end": "2027-01-30T20:00:00.000Z",
+            "summary": "LOS vs RED",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 133796,
+                    "name": "LOS",
+                    "slug": "los",
+                    "acronym": "LOS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png"
+                },
+                {
+                    "id": 161,
+                    "name": "RED Canids",
+                    "slug": "red-canids",
+                    "acronym": "RED",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900969": {
+            "id": 1900969,
+            "uid": "1900969@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-30T20:00:00.000Z",
+            "end": "2027-01-30T21:00:00.000Z",
+            "summary": "FUR vs FXW7",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 126688,
+                    "name": "FURIA Esports",
+                    "slug": "furia-uppercut",
+                    "acronym": "FUR",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png"
+                },
+                {
+                    "id": 136357,
+                    "name": "Fluxo W7M",
+                    "slug": "fluxo-w7m",
+                    "acronym": "FXW7",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900970": {
+            "id": 1900970,
+            "uid": "1900970@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-31T16:00:00.000Z",
+            "end": "2027-01-31T17:00:00.000Z",
+            "summary": "RED vs KBM",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 161,
+                    "name": "RED Canids",
+                    "slug": "red-canids",
+                    "acronym": "RED",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png"
+                },
+                {
+                    "id": 136646,
+                    "name": "KaBuM! Ilha das Lendas",
+                    "slug": "kabum-ilha-das-lendas",
+                    "acronym": "KBM",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900971": {
+            "id": 1900971,
+            "uid": "1900971@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-31T17:00:00.000Z",
+            "end": "2027-01-31T18:00:00.000Z",
+            "summary": "VKS vs FUR",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 132315,
+                    "name": "Keyd Stars",
+                    "slug": "vivo-keyd-stars",
+                    "acronym": "VKS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png"
+                },
+                {
+                    "id": 126688,
+                    "name": "FURIA Esports",
+                    "slug": "furia-uppercut",
+                    "acronym": "FUR",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900972": {
+            "id": 1900972,
+            "uid": "1900972@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-31T18:00:00.000Z",
+            "end": "2027-01-31T19:00:00.000Z",
+            "summary": "KBM vs LOS",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 136646,
+                    "name": "KaBuM! Ilha das Lendas",
+                    "slug": "kabum-ilha-das-lendas",
+                    "acronym": "KBM",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png"
+                },
+                {
+                    "id": 133796,
+                    "name": "LOS",
+                    "slug": "los",
+                    "acronym": "LOS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900973": {
+            "id": 1900973,
+            "uid": "1900973@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-31T19:00:00.000Z",
+            "end": "2027-01-31T20:00:00.000Z",
+            "summary": "LLL vs FXW7",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 128313,
+                    "name": "LOUD",
+                    "slug": "loud",
+                    "acronym": "LLL",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png"
+                },
+                {
+                    "id": 136357,
+                    "name": "Fluxo W7M",
+                    "slug": "fluxo-w7m",
+                    "acronym": "FXW7",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900974": {
+            "id": 1900974,
+            "uid": "1900974@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-01-31T20:00:00.000Z",
+            "end": "2027-01-31T21:00:00.000Z",
+            "summary": "LOS vs PNG",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 133796,
+                    "name": "LOS",
+                    "slug": "los",
+                    "acronym": "LOS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png"
+                },
+                {
+                    "id": 94,
+                    "name": "paiN Gaming",
+                    "slug": "pain-gaming",
+                    "acronym": "PNG",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900975": {
+            "id": 1900975,
+            "uid": "1900975@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-06T16:00:00.000Z",
+            "end": "2027-02-06T17:00:00.000Z",
+            "summary": "VKS vs LLL",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 132315,
+                    "name": "Keyd Stars",
+                    "slug": "vivo-keyd-stars",
+                    "acronym": "VKS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png"
+                },
+                {
+                    "id": 128313,
+                    "name": "LOUD",
+                    "slug": "loud",
+                    "acronym": "LLL",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900976": {
+            "id": 1900976,
+            "uid": "1900976@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-06T17:00:00.000Z",
+            "end": "2027-02-06T18:00:00.000Z",
+            "summary": "FXW7 vs LOS",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 136357,
+                    "name": "Fluxo W7M",
+                    "slug": "fluxo-w7m",
+                    "acronym": "FXW7",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png"
+                },
+                {
+                    "id": 133796,
+                    "name": "LOS",
+                    "slug": "los",
+                    "acronym": "LOS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900977": {
+            "id": 1900977,
+            "uid": "1900977@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-06T18:00:00.000Z",
+            "end": "2027-02-06T19:00:00.000Z",
+            "summary": "PNG vs RED",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 94,
+                    "name": "paiN Gaming",
+                    "slug": "pain-gaming",
+                    "acronym": "PNG",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png"
+                },
+                {
+                    "id": 161,
+                    "name": "RED Canids",
+                    "slug": "red-canids",
+                    "acronym": "RED",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900978": {
+            "id": 1900978,
+            "uid": "1900978@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-06T19:00:00.000Z",
+            "end": "2027-02-06T20:00:00.000Z",
+            "summary": "FUR vs KBM",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 126688,
+                    "name": "FURIA Esports",
+                    "slug": "furia-uppercut",
+                    "acronym": "FUR",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png"
+                },
+                {
+                    "id": 136646,
+                    "name": "KaBuM! Ilha das Lendas",
+                    "slug": "kabum-ilha-das-lendas",
+                    "acronym": "KBM",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900979": {
+            "id": 1900979,
+            "uid": "1900979@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-07T16:00:00.000Z",
+            "end": "2027-02-07T17:00:00.000Z",
+            "summary": "RED vs FXW7",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 161,
+                    "name": "RED Canids",
+                    "slug": "red-canids",
+                    "acronym": "RED",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png"
+                },
+                {
+                    "id": 136357,
+                    "name": "Fluxo W7M",
+                    "slug": "fluxo-w7m",
+                    "acronym": "FXW7",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900980": {
+            "id": 1900980,
+            "uid": "1900980@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-07T17:00:00.000Z",
+            "end": "2027-02-07T18:00:00.000Z",
+            "summary": "LLL vs LOS",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 128313,
+                    "name": "LOUD",
+                    "slug": "loud",
+                    "acronym": "LLL",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png"
+                },
+                {
+                    "id": 133796,
+                    "name": "LOS",
+                    "slug": "los",
+                    "acronym": "LOS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900981": {
+            "id": 1900981,
+            "uid": "1900981@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-07T18:00:00.000Z",
+            "end": "2027-02-07T19:00:00.000Z",
+            "summary": "PNG vs FUR",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 94,
+                    "name": "paiN Gaming",
+                    "slug": "pain-gaming",
+                    "acronym": "PNG",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png"
+                },
+                {
+                    "id": 126688,
+                    "name": "FURIA Esports",
+                    "slug": "furia-uppercut",
+                    "acronym": "FUR",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1900982": {
+            "id": 1900982,
+            "uid": "1900982@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-07T19:00:00.000Z",
+            "end": "2027-02-07T20:00:00.000Z",
+            "summary": "KBM vs VKS",
+            "status": null,
+            "opponents": [
+                {
+                    "id": 136646,
+                    "name": "KaBuM! Ilha das Lendas",
+                    "slug": "kabum-ilha-das-lendas",
+                    "acronym": "KBM",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png"
+                },
+                {
+                    "id": 132315,
+                    "name": "Keyd Stars",
+                    "slug": "vivo-keyd-stars",
+                    "acronym": "VKS",
+                    "imageUrl": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png"
+                }
+            ],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1901015": {
+            "id": 1901015,
+            "uid": "1901015@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-13T16:00:00.000Z",
+            "end": "2027-02-13T19:00:00.000Z",
+            "summary": "(Play-In) Qualification match 1: TBD vs TBD",
+            "status": null,
+            "opponents": [],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1901016": {
+            "id": 1901016,
+            "uid": "1901016@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-13T19:00:00.000Z",
+            "end": "2027-02-13T22:00:00.000Z",
+            "summary": "(Play-In) Qualification match 2: TBD vs TBD",
+            "status": null,
+            "opponents": [],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
+        },
+        "1901017": {
+            "id": 1901017,
+            "uid": "1901017@zlypher.github.io",
+            "sequence": 1,
+            "start": "2027-02-14T16:00:00.000Z",
+            "end": "2027-02-14T21:00:00.000Z",
+            "summary": "(Play-In) Qualification match 3: TBD vs TBD",
+            "status": null,
+            "opponents": [],
+            "leagueId": 302,
+            "leagueName": "CBLOL"
         }
     }
 }
